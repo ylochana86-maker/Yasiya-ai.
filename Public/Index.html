@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="si">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1d">
+  <meta name="description" content="YASIYA AI - Sinhala and English AI voice assistant">
+  <title>YASIYA AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="YASIYA AI home">
+        <span class="brand-mark">Y</span><span>YASIYA <b>AI</b></span>
+      </a>
+      <span class="status"><i></i> AI ASSISTANT</span>
+    </header>
+
+    <section class="hero">
+      <div class="orb-wrap"><div class="orb"><div class="orb-core">Y</div></div></div>
+      <p class="eyebrow">YOUR SMART AI COMPANION</p>
+      <h1>Welcome to <span>YASIYA AI</span></h1>
+      <p class="sub">ඔබේම AI සහායකයා · Your bilingual AI assistant</p>
+      <button id="welcomeBtn" class="welcome-btn" type="button">🔊 Welcome message අහන්න</button>
+    </section>
+
+    <section class="chat-panel" aria-label="AI chat">
+      <div class="chat-heading">
+        <div><strong>Chat with YASIYA</strong><small>සිංහලෙන් හෝ English වලින් අහන්න</small></div>
+        <span class="online">● Online</span>
+      </div>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="message ai">
+          <div class="avatar">Y</div>
+          <div class="bubble"><b>YASIYA AI</b><p>ආයුබෝවන්! මගෙන් ඕනෑම ප්‍රශ්නයක් අහන්න. 😊<br>Hello! Ask me anything.</p></div>
+        </div>
+      </div>
+      <div class="input-area">
+        <div class="tools">
+          <label class="language-label" for="language">භාෂාව / Language</label>
+          <select id="language" aria-label="Voice language">
+            <option value="si-LK">සිංහල</option>
+            <option value="en-US">English</option>
+          </select>
+        </div>
+        <form id="chatForm">
+          <textarea id="prompt" rows="1" maxlength="6000" placeholder="මෙතැන ප්‍රශ්නය ලියන්න... / Type your question..." aria-label="Your message"></textarea>
+          <button id="micBtn" class="icon-btn" type="button" title="Speak" aria-label="Speak">🎙️</button>
+          <button id="sendBtn" class="send-btn" type="submit" aria-label="Send">➤</button>
+        </form>
+        <div class="input-foot"><span id="voiceStatus">🎤 Voice input supported on compatible browsers</span><span>YASIYA AI</span></div>
+      </div>
+    </section>
+    <footer>Made with ❤️ for Sinhala & English speakers <span>AI can make mistakes — verify important information.</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
