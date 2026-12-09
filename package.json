@@ -1,0 +1,8 @@
+{
+  "name": "yasiya-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YASIYA AI Sinhala and English voice assistant website",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
